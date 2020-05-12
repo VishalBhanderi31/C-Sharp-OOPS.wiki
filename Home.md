@@ -6,3 +6,14 @@ Hello, Here I am introducing some basic amazing features of C# that every develo
   - Superclass/Baseclass/ParentClass
   - Childclass/Derivedclass/SubClass
 
+public class PresentationObject
+{
+      // Common shared code
+}
+
+public class Text : PresentationObject
+{
+      // Code specific to Text class
+}
+
+
