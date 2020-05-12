@@ -11,7 +11,7 @@ Two major benefits to use Inheritance,
 - Polymorphic behavior
  
 
-public class PresentationObject
+`public class PresentationObject
 {
       // Common shared code
 }
@@ -20,6 +20,7 @@ public class Text : PresentationObject
 {
       // Code specific to Text class
 }
+`
 
 In C#, We have an **"Object"** class, which is a parent of all classes. Also it will automatically be inherited with 4 methods.
 1) Equals()
