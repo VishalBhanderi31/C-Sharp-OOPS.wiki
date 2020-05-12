@@ -8,7 +8,7 @@ Hello, Here I am introducing some basic amazing features of C# that every develo
 
 Two major benefits to use Inheritance, 
 - Code re-use
-- Polymorphic behaviour
+- Polymorphic behavior
  
 
 public class PresentationObject
