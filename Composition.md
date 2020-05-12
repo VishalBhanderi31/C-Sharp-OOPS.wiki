@@ -11,5 +11,16 @@ Example:- Car has an Engine.
  - Dbmigrator requires logging
  - Installer requires logging
 
-![dsffdfd](dfd)
+//Syntax
+public class Installer
+{
+       private Logger _logger;
+       
+       public Installer(Logger logger)
+       {
+              _logger = logger;
+       }
+
+
+}
 
