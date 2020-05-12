@@ -2,7 +2,13 @@ Composition is another kind of relationship between two classes that allows one 
 Has-a relationship
 Example:- Car has an Engine.
 
-Benefits
+## Benefits
  - Code re-use
  - More flexibility
  - A means to loose-coupling
+
+## Examples
+ - Dbmigrator requires logging
+ - Installer requires logging
+
+
