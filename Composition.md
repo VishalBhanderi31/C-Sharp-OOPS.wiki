@@ -16,7 +16,6 @@ Example:- Car has an Engine.
 public class Installer
 {
        private Logger _logger;
-       
        public Installer(Logger logger)
        {
               _logger = logger;
