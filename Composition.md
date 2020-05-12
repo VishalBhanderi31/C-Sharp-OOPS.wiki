@@ -12,6 +12,7 @@ Example:- Car has an Engine.
  - Installer requires logging
 
 //Syntax
+
 public class Installer
 {
        private Logger _logger;
@@ -20,7 +21,5 @@ public class Installer
        {
               _logger = logger;
        }
-
-
 }
 
