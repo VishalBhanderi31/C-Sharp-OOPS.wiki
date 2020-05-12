@@ -16,4 +16,6 @@ public class Text : PresentationObject
       // Code specific to Text class
 }
 
+In C#, We have an **"Object"** class, which is a parent of all classes.
+
 
