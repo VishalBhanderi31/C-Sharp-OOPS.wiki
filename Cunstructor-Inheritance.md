@@ -1,0 +1,2 @@
+- Base class constructors are always executed first.
+- Base class constructors are not inherited.
