@@ -17,6 +17,15 @@ Agenda
 
 `**Downcasting**`  
 `Circle anotherCircle = (Circle)shape;`  
-It throws an InvalidCastException
+It throws an InvalidCastException To Prevent this happening we use "as" keyword
+
+`Instead of this,`  
+``Car car = (Car) obj;``  
+`we can use like below to get rid of Exception`  
+`Car car = obj as Carl;  // If it can not convert than return null`  
+`if(car != null)  `  
+`{`  
+`}`  
+
 
 
