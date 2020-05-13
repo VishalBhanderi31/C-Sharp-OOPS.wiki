@@ -17,5 +17,6 @@ Agenda
 
 `**Downcasting**`  
 `Circle anotherCircle = (Circle)shape;`  
+It throws an InvalidCastException
 
 
