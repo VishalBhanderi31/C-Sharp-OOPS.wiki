@@ -27,5 +27,14 @@ It throws an InvalidCastException To Prevent this happening we use "as" keyword
 `{`  
 `}`  
 
+We also have is Keyword, with the help od is the keyword we can check the type of an object.
+`if(obj as Car)`  
+`{`  
+     `Car car = (Car) obj;`  
+     `...`  
+`}`  
+
+
+
 
 
