@@ -6,3 +6,7 @@ Agenda
 `public class Shape`  
 `{ `  
 `} `  
+
+`public class Circle : Shape  `
+`{  `
+`}  `
