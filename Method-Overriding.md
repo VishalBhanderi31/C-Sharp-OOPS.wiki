@@ -19,3 +19,29 @@ For example,
 `{`  
   
 `}` 
+
+`Why is there need of Method Overriding,`  
+
+`public class BaseParentSuper`  
+`{`  
+`####    public void Display()`  
+`####    { Console.WriteLine("Execute BaseParentSuper");} `  
+`}`  
+  
+`public class DerivedChildSub`  
+`{`  
+`####    public void Display()`  
+`####    { Console.WriteLine("Execute DerivedChildSub");} `  
+`}`  
+  
+`public class Demo`  
+`{`  
+`####public static void Main()`  
+`####{`  
+`####    BaseParentSuper base = new BaseParentSuper();`  
+`####    base.Display()`  
+`####    base = new DerivedChildSub();`  
+`####    base.Display()`  
+`####}`  
+`}`    
+
