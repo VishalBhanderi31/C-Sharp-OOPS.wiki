@@ -4,7 +4,7 @@
 
 `public class Shape`  
 `{`  
-`.       //It has some property like Height, Width, etc.    `  
+    //It has some property like Height, Width, etc.    `  
 `.       public void Draw()    `  
 `.       {  `  
 `.       } `     
