@@ -1,5 +1,15 @@
 - Modifying an implementation of an inherited method. In inheritance, When we want to modify an implementation the method that we inherited from the base class. Maybe this implementation which define in base class does not apply to derived class.
 
+`    public class Guitar : MusicalInstrument`
+    `{`
+        `//public int Id { get; set; }`
+        `public override void Play()`
+        `{`
+            `Console.WriteLine("Play Guitar");`
+        `}`
+    `}`
+
+
 For example,
 
 `public class Shape`  
