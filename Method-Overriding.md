@@ -5,9 +5,9 @@ For example,
 `public class Shape`  
 `{`  
     `//It has some property like Height, Width, etc.`  
-    `public void Draw()`  
-    `{`  
-    `}`  
+      `public void Draw()`  
+      `{`  
+      `}`  
 `}`  
 
 `public class Circle : Shape`  
