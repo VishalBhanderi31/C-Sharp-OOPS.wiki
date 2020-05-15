@@ -45,4 +45,7 @@ For example,
 `####}`  
 `}`    
 
-hat's because the function is invoked based on type of the reference and not to what the reference variable b refers to. Since b is a reference of type BC, the function Display() of class BC will be invoked, no matter whom b refers to. Take one more example.
+hat's because the function is invoked based on the type of the reference and not to what the reference variable b refers to. Since b is a reference of type BC, the function Display() of class BC will be invoked, no matter whom b refers to. Take one more example.
+
+Just refer 
+![Inheritance ](https://media.geeksforgeeks.org/wp-content/uploads/overriding-in-C-1.png)
