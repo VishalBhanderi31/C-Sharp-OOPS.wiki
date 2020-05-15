@@ -87,7 +87,7 @@ class derived : baseClass
 	} 
 } 
 
-class GFG { 
+`class GFG { `
 	
 	// Main Method 
 	public static void Main() 
@@ -109,5 +109,5 @@ class GFG {
 		obj.show(); 
 		
 	} 
-} 
+`} `
 
